@@ -1,0 +1,20 @@
+{
+  "idf.portWin": "COM10",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "clangd.path": "C:\\Users\\sabar\\.espressif\\tools\\esp-clang\\15.0.0-23786128ae\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=C:\\Users\\sabar\\.espressif\\tools\\xtensa-esp32s3-elf\\esp-12.2.0_20230208\\xtensa-esp32s3-elf\\bin\\xtensa-esp32s3-elf-gcc.exe",
+    "--compile-commands-dir=e:\\2025_VITAL\\SVM_TOUCH\\ESP_DEMO\\06_LVGL_Proting\\build"
+  ],
+  "idf.flashType": "UART",
+  "files.associations": {
+    "lvgl.h": "c",
+    "lvgl_edit_handler.h": "c"
+  }
+}
